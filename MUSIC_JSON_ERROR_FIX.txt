@@ -1,0 +1,37 @@
+NIGHTFALL MUSIC SEARCH PATCH
+============================
+
+The /play search now calls Lavalink v4's documented REST endpoint directly:
+  GET /v4/loadtracks?identifier=...
+
+This avoids an unhandled JSON.parse failure when a node or reverse proxy
+returns an empty/non-JSON response. The bot now reports the HTTP status and
+a short response preview instead of crashing with "Unexpected end of JSON input".
+
+Search behavior:
+- Song names use Lavalink's native scsearch: prefix.
+- Direct SoundCloud URLs are resolved as URLs.
+- Results are converted with lavalink-client's buildTrack utility before
+  entering the existing queue/play flow.
+- The existing queue, skip, stop, pause, resume, loop, 24/7, and now-playing
+  behavior has not been intentionally redesigned.
+
+Deployment:
+1. Stop the bot.
+2. Replace the project files with this ZIP.
+3. Keep your current hosting-panel .env and its latest node credentials.
+4. Ensure the configured host is a hostname only (no https:// prefix),
+   port is correct, and secure is true for TLS nodes.
+5. Run npm install, then start the bot.
+
+Runtime requirement: Node.js 18 or newer (native fetch and AbortSignal.timeout).
+
+Verification performed:
+- ZIP integrity check.
+- node --check on every JavaScript file.
+- Static command-name check: 45 command files, 45 declared names, no duplicates.
+
+Not performed:
+- Cannot verify your private node's live HTTP response or Discord voice playback
+  from this archive alone. A public/shared node may still be offline, misconfigured,
+  or return an empty response; the new error will now identify that condition.

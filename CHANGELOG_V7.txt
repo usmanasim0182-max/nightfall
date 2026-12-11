@@ -1,0 +1,15 @@
+NightFall V7.1 — repair + dashboard refresh
+
+- Music command is now /play query (no /music command).
+- Added GuildVoiceStates intent and live member voice refresh.
+- Added voice permission checks and a 30-second voice readiness timeout.
+- Hardened YouTube result/URL validation to avoid Invalid URL from undefined results.
+- Added clearer voice-hosting/UDP failure messages.
+- Slash commands use guild scope only; startup clears stale global commands to prevent duplicates.
+- Removed deprecated ephemeral interaction option usage.
+- Rebuilt dashboard authentication with Discord OAuth2 routes.
+- Added dashboard server-permission authorization for every guild action.
+- Refreshed dashboard UI with grid/noise texture, aurora background, glass panels and responsive layout.
+- Ticket panel dashboard now uses its configured title/description.
+- Added .env.example and updated setup instructions.
+- Removed stale V6 documentation and stale package-lock; npm install regenerates the lockfile.

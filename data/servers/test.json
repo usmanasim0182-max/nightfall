@@ -1,0 +1,42 @@
+{
+  "prefix": "!",
+  "logChannelId": null,
+  "logsEnabled": false,
+  "autoroleIds": [],
+  "autoresponders": {},
+  "welcomeChannelId": null,
+  "welcomeMessage": "Welcome {user} to **{server}**! 🎉",
+  "welcomeImage": null,
+  "leaveChannelId": null,
+  "leaveMessage": "Goodbye {user} from **{server}**! We are now **{count}** members.",
+  "leaveImage": null,
+  "warnings": [],
+  "ticketCategories": [],
+  "ticketSupportRoleIds": [],
+  "ticketSupportUserIds": [],
+  "selfRoles": {
+    "panels": []
+  },
+  "automod": {
+    "enabled": false,
+    "words": [],
+    "links": false,
+    "invites": false,
+    "caps": false,
+    "spam": false,
+    "mentionSpam": false,
+    "duplicates": false,
+    "deleteMessage": true,
+    "timeoutMinutes": 0,
+    "ignoredChannelIds": [],
+    "ignoredRoleIds": []
+  },
+  "security": {
+    "antiNuke": false,
+    "antiLink": false,
+    "antiBot": false
+  },
+  "ai": {
+    "channelId": null
+  }
+}

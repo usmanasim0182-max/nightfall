@@ -1,0 +1,217 @@
+{
+  "guilds": {
+    "1454589593599868940": {
+      "messages": 106,
+      "commands": {
+        "tickets": 1,
+        "ticket": 1
+      },
+      "moderation": 0,
+      "tickets": 0,
+      "startedAt": 1788043500222
+    },
+    "1543360391898210324": {
+      "messages": 9,
+      "commands": {},
+      "moderation": 0,
+      "tickets": 0,
+      "startedAt": 1788045482183
+    },
+    "1543363238585049181": {
+      "messages": 4,
+      "commands": {},
+      "moderation": 0,
+      "tickets": 0,
+      "startedAt": 1788045485955
+    },
+    "1543364056692555857": {
+      "messages": 4,
+      "commands": {},
+      "moderation": 0,
+      "tickets": 0,
+      "startedAt": 1788045490191
+    },
+    "1543364368597651496": {
+      "messages": 10,
+      "commands": {},
+      "moderation": 0,
+      "tickets": 0,
+      "startedAt": 1788045494035
+    },
+    "1543364951647850526": {
+      "messages": 4,
+      "commands": {},
+      "moderation": 0,
+      "tickets": 0,
+      "startedAt": 1788045503662
+    },
+    "1539708590401654887": {
+      "messages": 27,
+      "commands": {
+        "help": 3,
+        "ticket": 6,
+        "botinserver": 1,
+        "tickets": 2
+      },
+      "moderation": 0,
+      "tickets": 3,
+      "startedAt": 1788063240140
+    },
+    "1569364219013632135": {
+      "messages": 681,
+      "commands": {
+        "loop": 7,
+        "play": 8,
+        "skip": 1,
+        "prefix": 1,
+        "support": 1,
+        "role": 3
+      },
+      "moderation": 0,
+      "tickets": 0,
+      "startedAt": 1795243724070
+    },
+    "1515492808901922827": {
+      "messages": 19,
+      "commands": {},
+      "moderation": 0,
+      "tickets": 0,
+      "startedAt": 1795251814931
+    },
+    "1568441947092160673": {
+      "messages": 228,
+      "commands": {},
+      "moderation": 0,
+      "tickets": 0,
+      "startedAt": 1795252388730
+    },
+    "1529604584941551657": {
+      "messages": 4,
+      "commands": {},
+      "moderation": 0,
+      "tickets": 0,
+      "startedAt": 1795262701601
+    },
+    "1476662907084210257": {
+      "messages": 10,
+      "commands": {},
+      "moderation": 0,
+      "tickets": 0,
+      "startedAt": 1795268591869
+    },
+    "1571528178214899864": {
+      "messages": 1648,
+      "commands": {
+        "play": 1,
+        "welcome": 3,
+        "leave": 1,
+        "loop": 2
+      },
+      "moderation": 0,
+      "tickets": 0,
+      "startedAt": 1795270166119
+    },
+    "1571286281760022598": {
+      "messages": 2,
+      "commands": {},
+      "moderation": 0,
+      "tickets": 0,
+      "startedAt": 1795445460062
+    },
+    "1555854699645763655": {
+      "messages": 41,
+      "commands": {},
+      "moderation": 0,
+      "tickets": 0,
+      "startedAt": 1795632774060
+    },
+    "1547150992351690802": {
+      "messages": 3,
+      "commands": {},
+      "moderation": 0,
+      "tickets": 0,
+      "startedAt": 1795725019901
+    },
+    "1520119781481517247": {
+      "messages": 2,
+      "commands": {},
+      "moderation": 0,
+      "tickets": 0,
+      "startedAt": 1795876193695
+    },
+    "1576287750871716002": {
+      "messages": 10,
+      "commands": {
+        "play": 1,
+        "loop": 1,
+        "lyrics": 2,
+        "autorole": 1
+      },
+      "moderation": 0,
+      "tickets": 0,
+      "startedAt": 1795938328192
+    },
+    "1561450804374675497": {
+      "messages": 2,
+      "commands": {},
+      "moderation": 0,
+      "tickets": 0,
+      "startedAt": 1796032598632
+    },
+    "1519065071261585409": {
+      "messages": 30,
+      "commands": {},
+      "moderation": 0,
+      "tickets": 0,
+      "startedAt": 1796055447152
+    },
+    "1538501106957815818": {
+      "messages": 2,
+      "commands": {},
+      "moderation": 0,
+      "tickets": 0,
+      "startedAt": 1796288065102
+    },
+    "1480157688641097840": {
+      "messages": 71,
+      "commands": {},
+      "moderation": 0,
+      "tickets": 0,
+      "startedAt": 1796503462164
+    },
+    "1483241199480471665": {
+      "messages": 3,
+      "commands": {},
+      "moderation": 0,
+      "tickets": 0,
+      "startedAt": 1796549639458
+    },
+    "1561292140053536798": {
+      "messages": 1,
+      "commands": {},
+      "moderation": 0,
+      "tickets": 0,
+      "startedAt": 1796901411786
+    }
+  },
+  "totals": {
+    "messages": 2921,
+    "commands": {
+      "tickets": 3,
+      "ticket": 7,
+      "help": 3,
+      "botinserver": 1,
+      "loop": 10,
+      "play": 10,
+      "skip": 1,
+      "prefix": 1,
+      "support": 1,
+      "welcome": 3,
+      "leave": 1,
+      "lyrics": 2,
+      "autorole": 1,
+      "role": 3
+    },
+    "tickets": 3
+  }
+}

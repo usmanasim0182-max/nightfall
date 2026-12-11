@@ -1,0 +1,14 @@
+Music configuration review
+===========================
+
+Configured node: freelavalinkvinster.in:443 (TLS)
+Lavalink generation: v4
+Password published by the public node directory: youshallnotpass
+Source compatibility: the directory explicitly lists SoundCloud.
+
+This is a public shared node, not a guaranteed service. Confirm its live status
+before relying on it. Change LAVALINK_HOST, LAVALINK_PORT, LAVALINK_PASSWORD,
+LAVALINK_SECURE, and LAVALINK_NAME in your private .env if its operator changes
+the connection details.
+
+The code continues to restrict playback/search to SoundCloud.

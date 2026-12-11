@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#08060f">
+  <title>NightFall • Control Center</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <div class="bg-grid"></div><div class="aurora aurora-a"></div><div class="aurora aurora-b"></div>
+  <aside class="sidebar">
+    <div class="brand"><span class="brand-mark">✦</span><div><b>NIGHTFALL</b><small>CONTROL CENTER</small></div></div>
+    <div class="server-picker"><span class="eyebrow">SERVER</span><select id="guildSelect"></select></div>
+    <nav>
+      <button data-p="dashboard" class="active"><i>⌂</i> Overview</button>
+      <button data-p="moderation"><i>◈</i> Moderation</button>
+      <button data-p="tickets"><i>▣</i> Tickets</button>
+      <button data-p="autoresponder"><i>↯</i> Auto Responder</button>
+      <button data-p="autorole"><i>♟</i> Auto Role</button>
+      <button data-p="automod"><i>◉</i> AutoMod</button>
+      <button data-p="members"><i>♙</i> Members</button>
+      <button data-p="channels"><i>▤</i> Channels</button>
+      <button data-p="roles"><i>◆</i> Roles</button>
+      <button data-p="settings"><i>⚙</i> Settings</button>
+    </nav>
+    <div class="sidebar-card"><span class="spark">✦</span><b>NightFall Pro</b><p>Moderation, tickets, automation and music in one place.</p></div>
+  </aside>
+  <main>
+    <header class="topbar">
+      <div><div class="eyebrow">NIGHTFALL / DASHBOARD</div><strong id="pageTitle">Overview</strong></div>
+      <div class="top-actions"><div class="status" id="status"><span></span> Connecting…</div><button class="icon-btn" onclick="location.href='/api/auth/logout'" title="Logout">⇥</button></div>
+    </header>
+    <section id="app"></section>
+  </main>
+  <div id="toastHost"></div>
+  <script src="/app.js"></script>
+</body>
+</html>

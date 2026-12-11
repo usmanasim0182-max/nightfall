@@ -1,0 +1,15 @@
+{
+  "name": "nightfall-bot",
+  "version": "7.1.0",
+  "description": "NightFall all-in-one Discord moderation, SoundCloud-only Lavalink music, tickets and dashboard bot",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "deploy": "node deploy-command.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.25.1",
+    "express": "^5.1.0",
+    "lavalink-client": "^2.11.0"
+  }
+}
